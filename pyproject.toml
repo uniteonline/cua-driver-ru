@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cua-driver-ru"
+version = "0.1.0"
+description = "Russian MIT distribution, Windows 1-click installer, and 152-FZ banking/Gosuslugi MCP privacy proxy for Cua Driver — pairs seamlessly with ru-open-skydive."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Modelseed", email = "admin@modelseed.dev" }
+]
+keywords = [
+    "cua-driver",
+    "computer-use",
+    "mcp",
+    "windows",
+    "russian",
+    "152-fz",
+    "privacy",
+    "background-automation",
+    "ru-open-skydive",
+    "modelseed",
+]
+dependencies = []
+
+[project.scripts]
+cua-driver-ru = "cua_driver_ru.cli:main"
+
+[project.urls]
+Repository = "https://github.com/uniteonline/cua-driver-ru"
+Homepage = "https://github.com/uniteonline/ru-open-skydive"
+
+[tool.setuptools.packages.find]
+include = ["cua_driver_ru*"]
