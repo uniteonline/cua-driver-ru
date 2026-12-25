@@ -9,6 +9,7 @@
 > Позволяет Claude Code, Cursor, Codex и голосовому агенту **[ru-open-skydive v0.4.0](https://github.com/uniteonline/ru-open-skydive)** управлять Windows-приложениями **в фоне без захвата вашей физической мыши и фокуса**, при этом жёстко блокируя доступ ИИ к банкам РФ, Госуслугам и менеджерам паролей до того, как хоть один пиксель попадёт в LLM.
 >
 > **API без VPN в РФ (DeepSeek V4.1 / Claude 5.6 / GPT-6.2):** [Получить 200+ бесплатных тест-кредитов Modelseed →](https://console.modelseed.dev/sign-up?tool=cua-driver-ru&utm_source=github&utm_medium=readme&utm_campaign=cua-driver-ru)
+> **Подробный гайд на русском (MCP, 1С, 152-ФЗ и связка с ru-open-skydive v0.4.0):** [cua-driver-ru: локальный MCP-сервер для Windows →](https://modelseed.dev/blog/cua-driver-ru-lokalnyy-mcp-server-upravlenie-windows-ii/?utm_source=github&utm_medium=readme&utm_campaign=cua-driver-ru)
 
 ---
 
