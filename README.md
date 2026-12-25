@@ -2,10 +2,12 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-b4e348.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B%20stdlib-38bdf8.svg)](pyproject.toml)
+[![Merged in trycua/cua main](https://img.shields.io/badge/Merged%20in%20trycua%2Fcua%20main-PR%20%2310369%20(%609dcbcbd%60)-10b981.svg)](https://github.com/trycua/cua/pull/10369)
 [![Upstream: trycua/cua](https://img.shields.io/badge/Upstream-trycua%2Fcua%20(MIT)-a78bfa.svg)](https://github.com/trycua/cua)
 [![Paired with ru-open-skydive](https://img.shields.io/badge/Pairs%20with-ru--open--skydive%20v0.4.0-22c55e.svg)](https://github.com/uniteonline/ru-open-skydive)
 
-> **Независимая русскоязычная MIT-обёртка поверх [Cua Driver (`trycua/cua`)](https://github.com/trycua/cua).**
+> **Независимая русскоязычная MIT-обёртка поверх [Cua Driver (`trycua/cua`)](https://github.com/trycua/cua) от контрибьюторов официального ядра.**
+> Наш патч исправления Windows-хоткеев для русской раскладки ЙЦУКЕН официально принят в `main` репозитория [`trycua/cua`](https://github.com/trycua/cua/pull/10369) (**PR #10369**, commit `9dcbcbd`, 123/123 CI-проверок пройдены).
 > Позволяет Claude Code, Cursor, Codex и голосовому агенту **[ru-open-skydive v0.4.0](https://github.com/uniteonline/ru-open-skydive)** управлять Windows-приложениями **в фоне без захвата вашей физической мыши и фокуса**, при этом жёстко блокируя доступ ИИ к банкам РФ, Госуслугам и менеджерам паролей до того, как хоть один пиксель попадёт в LLM.
 >
 > **API без VPN в РФ (DeepSeek V4.1 / Claude 5.6 / GPT-6.2):** [Получить 200+ бесплатных тест-кредитов Modelseed →](https://console.modelseed.dev/sign-up?tool=cua-driver-ru&utm_source=github&utm_medium=readme&utm_campaign=cua-driver-ru)
